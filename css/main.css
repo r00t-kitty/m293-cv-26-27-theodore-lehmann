@@ -16,15 +16,18 @@ header {
 }
 
 footer {
-    background-color: var(--couleur_principal)
+    background-color: var(--couleur_principal);
+    text-align: center;
 }
 
 h1 {
     font-size: 4rem;
+    text-align: center;
 }
 
 h2 {
     font-size: 3rem;
+    text-align: center;
 }
 
 .maj {
