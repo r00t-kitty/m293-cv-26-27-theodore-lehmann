@@ -15,19 +15,28 @@ header {
     background-color: var(--couleur_principal)
 }
 
+h1, h2, footer {
+    text-align: center;
+}
+
+a img {
+    border: var(--couleur_fond)
+} /* DONT WORK! */
+
+img {
+    max-width: 200px;
+}
+
 footer {
     background-color: var(--couleur_principal);
-    text-align: center;
 }
 
 h1 {
-    font-size: 4rem;
-    text-align: center;
+    font-size: 4rem
 }
 
 h2 {
-    font-size: 3rem;
-    text-align: center;
+    font-size: 3rem
 }
 
 .maj {
@@ -40,4 +49,8 @@ h2 {
 
 .heavy {
     font-weight: bold;
+}
+
+nav a:hover {
+    color: var(--couleur_contraste);
 }
