@@ -1,0 +1,40 @@
+:root {
+    --couleur_principal: #0B132B;
+    --couleur_secondaire: #5BC0BE;
+    --couleur_fond: #000300;
+    --couleur_contraste: #FFFBFF
+}
+
+body {
+    background-color: var(--couleur_fond);
+    color: #FFFBFF;
+    line-height: 1.1;
+}
+
+header {
+    background-color: var(--couleur_principal)
+}
+
+footer {
+    background-color: var(--couleur_principal)
+}
+
+h1 {
+    font-size: 4rem;
+}
+
+h2 {
+    font-size: 3rem;
+}
+
+.maj {
+    text-transform: uppercase;
+}
+
+.italic {
+    font-style: italic;
+}
+
+.heavy {
+    font-weight: bold;
+}
